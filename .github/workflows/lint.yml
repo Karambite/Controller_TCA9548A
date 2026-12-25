@@ -8,4 +8,4 @@ jobs:
       - uses: actions/checkout@v7
       - uses: arduino/arduino-lint-action@v1
         with:
-          library-manager: submit # Change to 'update' after your library is accepted
+          library-manager: update # Change to 'update' after your library is accepted
